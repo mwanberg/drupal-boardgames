@@ -1,0 +1,62 @@
+# Composer-managed code (everything below is rebuilt from composer.lock)
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+
+# Drupal scaffold also drops these into web/; they're regenerated:
+/web/.csslintrc
+/web/.editorconfig
+/web/.eslintignore
+/web/.eslintrc.json
+/web/.gitattributes
+/web/.ht.router.php
+/web/.htaccess
+/web/INSTALL.txt
+/web/README.md
+/web/autoload.php
+/web/example.gitignore
+/web/index.php
+/web/robots.txt
+/web/update.php
+/web/web.config
+
+# Sensitive / per-environment settings
+/web/sites/*/settings.php
+/web/sites/*/settings.local.php
+/web/sites/*/services.yml
+/web/sites/*/services.local.yml
+
+# Keep example/template files visible:
+!/web/sites/*/default.settings.php
+!/web/sites/*/default.services.yml
+!/web/sites/example.settings.local.php
+
+# User content
+/web/sites/*/files
+/web/sites/*/private
+/web/sites/simpletest
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build artifacts / local logs
+/node_modules/
+*.log
+
+# DDEV
+.ddev/.dbimports/
+.ddev/.global_commands/
+.ddev/db_snapshots/
+.ddev/import-db/
+.ddev/import.yaml
+.ddev/providers/
+.ddev/traefik/
+.ddev/xhprof/
+.ddev/**/last-result.yaml
